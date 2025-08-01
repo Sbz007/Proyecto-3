@@ -1,0 +1,31 @@
+ID,Nombre,Apellido,Correo,Teléfono,Ciudad,Distrito,Edad
+2,María,López,mlopez1@gmail.com,987654321,Lima,Miraflores,28
+3,Juan,Pérez,jperez2@gmail.com,987654322,Arequipa,Cercado,35
+4,Ana,Ramírez,aramirez3@gmail.com,987654323,Trujillo,Víctor Larco,24
+5,Carlos,García,cgarcia4@gmail.com,987654324,Lima,San Isidro,41
+6,Lucía,Martínez,lmartinez5@gmail.com,987654325,Cusco,Wanchaq,32
+7,Pedro,Fernández,pfernandez6@gmail.com,987654326,Lima,San Borja,37
+8,Sofía,Torres,storres7@gmail.com,987654327,Chiclayo,José Leonardo Ortiz,29
+9,Miguel,Gómez,mgomez8@gmail.com,987654328,Lima,Surco,27
+10,Camila,Ruiz,cruiz9@gmail.com,987654329,Arequipa,Yanahuara,31
+11,Diego,Sánchez,dsanchez10@gmail.com,987654330,Lima,Lince,34
+12,Valentina,Castro,vcastro11@gmail.com,987654331,Piura,Castilla,25
+13,José,Morales,jmorales12@gmail.com,987654332,Lima,Comas,30
+14,Isabella,Vargas,ivargas13@gmail.com,987654333,Cusco,San Sebastián,26
+15,Andrés,Rojas,arojas14@gmail.com,987654334,Lima,Breña,33
+16,Daniela,Flores,dflores15@gmail.com,987654335,Lima,Jesús María,22
+17,Sebastián,Navarro,snavarro16@gmail.com,987654336,Tacna,Alto de la Alianza,29
+18,Fernanda,Mendoza,fmendoza17@gmail.com,987654337,Lima,Pueblo Libre,30
+19,Alejandro,Silva,asilva18@gmail.com,987654338,Arequipa,Cayma,36
+20,Paula,Ortega,portega19@gmail.com,987654339,Lima,San Miguel,27
+21,Tomás,Delgado,tdelgado20@gmail.com,987654340,Trujillo,El Porvenir,31
+22,Martina,Reyes,mreyes21@gmail.com,987654341,Lima,Villa El Salvador,25
+23,Nicolás,Guerrero,nguerrero22@gmail.com,987654342,Cusco,San Jerónimo,28
+24,Antonia,Cruz,acruz23@gmail.com,987654343,Lima,Los Olivos,29
+25,Gabriel,Peña,gpena24@gmail.com,987654344,Iquitos,Punchana,32
+26,Josefina,Campos,jcampos25@gmail.com,987654345,Lima,La Molina,40
+27,Matías,Salas,msalas26@gmail.com,987654346,Lima,Surquillo,33
+28,Florencia,Ibarra,fibarra27@gmail.com,987654347,Piura,Veintiséis de Octubre,31
+29,Felipe,Espinoza,fespinoza28@gmail.com,987654348,Arequipa,Cerro Colorado,35
+30,Agustina,León,aleon29@gmail.com,987654349,Cusco,San Blas,27
+31,Emilio,Fuentes,efuentes30@gmail.com,987654350,Lima,Magdalena,30
